@@ -4,7 +4,7 @@ Use the existing Bootstrap 5.3.9 CSS and standard HTML/JavaScript. No npm, build
 
 ## Start a prototype
 
-With permission to create files, choose an existing output parent outside application code (a temporary location for discussion). From the skill directory run:
+With permission to create files, prefer the current Copilot session's `files/` directory as the existing output parent for discussion prototypes, following the [session rules](../SKILL.md#chat-svg-delivery). If unavailable, use an authorized local output directory outside application code. From the skill directory run (replace the example parent with the actual directory):
 
 ```powershell
 & ./scripts/new-prototype.ps1 -OutputParent 'C:\Temp\mockups' -Name review -Template table
