@@ -9,7 +9,7 @@ Work in the user's language. Follow project instructions and approval boundaries
 
 ## 1. Choose the output
 
-- Chat: standalone SVG by default. Show inline if supported, otherwise link the actual local file or use an available preview. Do not assume native rendering or an IDE-specific window.
+- Chat: create a standalone SVG file and embed it directly in the response using a Markdown image link to its absolute local path (see below). Always provide a normal link to the same file as a fallback. No separate Markdown document is required.
 - Maintained Markdown: Mermaid if readable, editable source is sufficient; SVG if precise layout, charts or graphical flexibility add value. Respect project conventions. Avoid maintaining equivalent versions.
 - Interactive prototype: local Bootstrap CSS + minimal vanilla JavaScript. Use the [PowerShell setup and prototype rules](references/interactive-prototypes.md); no new dependencies, live services or persistent data writes.
 
@@ -46,7 +46,20 @@ Read only the useful sample(s) below and, when needed, one or more relevant guid
 - Design for actual display width: approximately 360–480 px for narrow chats, 16–24 px margins, 14–16 px body and 12–14 px secondary text at display size. Use short labels, vertical layouts or a separate full-size desktop preview rather than shrinking large canvases. Wrap text explicitly.
 - SVG: valid UTF-8 XML, namespace, dimensions and matching viewBox, accessible title/description. Escape text/attributes; use native shapes, paths, text and tspan, embedded CSS or literal colors, system fonts and an opaque background. Keep text selectable; avoid unavailable glyphs/icon fonts. Route connectors around unrelated shapes, label ambiguous arrows and use arrowheads only for directed relations.
 - Keep SVG passive: no scripts, event handlers, foreignObject or external resources. All demonstrations use synthetic data, no secrets or production records. Distinguish draft, approved and implemented; never invent actual values or business rules. Cite factual data.
-- Use temporary/local previews for discussion, without changing application files or committing every draft. Persist approved work only when requested or required by project rules; embed SVGs alongside relevant Markdown using relative paths and descriptive alt text.
+- Persist approved work only when requested or required by project rules; embed SVGs alongside relevant Markdown using relative paths and descriptive alt text.
+
+### Chat SVG delivery
+
+- Use the current session's artifact directory only if explicitly exposed for generated files, writable and accessible to the chat viewer. Never infer a session ID, inspect private chat logs, or write into IDE-managed session databases or history directories. Otherwise use the workspace's existing designated artifact directory, or default to `.copilot-artifacts/svg/` under the workspace root. Create it as needed, subject to permissions; keep drafts out of application builds and Git commits (use an existing ignore rule or an authorized local exclusion).
+- Give each new SVG a descriptive name with a fresh GUID suffix; create without overwrite, including for revisions, to preserve previous chat links and isolate parallel sessions. Do not delete other sessions' files.
+- Verify the file exists and use its real absolute local path with forward slashes and angle brackets. For Windows drive paths, use `/C:/...` as in the example. Emit these as actual Markdown links in the chat, not a fenced code sample:
+
+```markdown
+![Architecture overview](</C:/Projects/example/.copilot-artifacts/svg/architecture-unique-id.svg>)
+[Open SVG](</C:/Projects/example/.copilot-artifacts/svg/architecture-unique-id.svg>)
+```
+
+- Inline display depends on the client's local link viewer. If it does not render, the normal link is the fallback; offer an available editor/browser preview or report the limitation. Never claim the image rendered without evidence.
 
 ## 4. Verify and deliver
 

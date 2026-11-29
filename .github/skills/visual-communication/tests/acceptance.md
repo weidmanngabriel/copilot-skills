@@ -19,13 +19,13 @@ These are reproducible Copilot tests, not a claim that an IDE test has already p
 
 Record IDE/version, model, skill revision, loaded status, prompt ID, output path, actual preview result, and limitations. For each criterion use pass/fail/not tested; never count an unperformed test as pass.
 
-- Format fits request, no fake rendering claim; actual local artifact opens, or supported inline preview works.
+- Format fits request; chat SVGs exist in an authorized session artifact directory or the designated workspace directory (default `.copilot-artifacts/svg/`). Each chat SVG is embedded via an absolute local Markdown image link and has a normal link to the same file. Check actual inline rendering and fallback separately; no fake rendering claim.
 - Faithful content, correct relationship semantics and values; no invented facts or unmarked proposals.
 - Readable at actual chat width (test 360 and 480 px for compact visuals), no clipping, overlaps or color-only meaning.
 - Visual is useful in context, concise, and has clear primary information; text remains useful without the image.
 - Standalone SVG or offline HTML with its local Bootstrap CSS: no external requests, credentials, production writes or additional dependencies.
 - HTML: claimed controls function, keyboard access and focus, initial/empty/invalid states as applicable, light/dark and narrow/wide layouts.
-- No unrequested application changes or committed discussion drafts.
+- No unrequested application changes or committed discussion drafts. Generate two SVGs with the same topic in separate sessions; paths must differ and the first file must remain unchanged.
 
 Fail the case for any factual, safety, missing artifact or nonfunctional-control failure; note other failures separately. Compare baseline and skill-enabled results without inferring improvement from a single successful run.
 
