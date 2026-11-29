@@ -19,7 +19,7 @@ These are reproducible Copilot tests, not a claim that an IDE test has already p
 
 Record IDE/version, model, skill revision, loaded status, prompt ID, output path, actual preview result, and limitations. For each criterion use pass/fail/not tested; never count an unperformed test as pass.
 
-- Format fits request; chat SVGs exist in an authorized session artifact directory or the designated workspace directory (default `.copilot-artifacts/svg/`). Each chat SVG is embedded via an absolute local Markdown image link and has a normal link to the same file. Check actual inline rendering and fallback separately; no fake rendering claim.
+- Format fits request; chat SVGs use the active Copilot session's `files/` directory (`.copilot/session-state/<session-id>/files/`) when available, otherwise the designated workspace directory (default `.copilot-artifacts/svg/`). Verify both cases and that no other session or session metadata is modified. Each chat SVG is embedded via an absolute local Markdown image link and has a normal link to the same file. Check actual inline rendering and fallback separately; no fake rendering claim.
 - Faithful content, correct relationship semantics and values; no invented facts or unmarked proposals.
 - Readable at actual chat width (test 360 and 480 px for compact visuals), no clipping, overlaps or color-only meaning.
 - Visual is useful in context, concise, and has clear primary information; text remains useful without the image.

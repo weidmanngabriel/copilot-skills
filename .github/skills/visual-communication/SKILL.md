@@ -50,16 +50,16 @@ Read only the useful sample(s) below and, when needed, one or more relevant guid
 
 ### Chat SVG delivery
 
-- Use the current session's artifact directory only if explicitly exposed for generated files, writable and accessible to the chat viewer. Never infer a session ID, inspect private chat logs, or write into IDE-managed session databases or history directories. Otherwise use the workspace's existing designated artifact directory, or default to `.copilot-artifacts/svg/` under the workspace root. Create it as needed, subject to permissions; keep drafts out of application builds and Git commits (use an existing ignore rule or an authorized local exclusion).
+- Default to the current Copilot session's `files` directory (`.copilot/session-state/<session-id>/files/`, resolved from the active session context; the base location can vary by client). Save chat SVGs directly there. Use the actual directory assigned to this session, provided it is writable and accessible to the chat viewer. Do not guess the session ID, select the most recent session, inspect private chat logs, or modify session metadata. If no session artifact directory is available, use the workspace's designated artifact directory or `.copilot-artifacts/svg/`. Keep drafts out of application builds and Git commits (use an existing ignore rule or an authorized local exclusion).
 - Give each new SVG a descriptive name with a fresh GUID suffix; create without overwrite, including for revisions, to preserve previous chat links and isolate parallel sessions. Do not delete other sessions' files.
 - Verify the file exists and use its real absolute local path with forward slashes and angle brackets. For Windows drive paths, use `/C:/...` as in the example. Emit these as actual Markdown links in the chat, not a fenced code sample:
 
 ```markdown
-![Architecture overview](</C:/Projects/example/.copilot-artifacts/svg/architecture-unique-id.svg>)
-[Open SVG](</C:/Projects/example/.copilot-artifacts/svg/architecture-unique-id.svg>)
+![Architecture overview](</C:/Users/example/.copilot/session-state/session-id/files/architecture-unique-id.svg>)
+[Open SVG](</C:/Users/example/.copilot/session-state/session-id/files/architecture-unique-id.svg>)
 ```
 
-- Inline display depends on the client's local link viewer. If it does not render, the normal link is the fallback; offer an available editor/browser preview or report the limitation. Never claim the image rendered without evidence.
+- Session files may be removed by the client when a session is cleaned up; persist approved documentation assets separately. Inline display depends on the client's local link viewer. If it does not render, the normal link is the fallback; offer an available editor/browser preview or report the limitation. Never claim the image rendered without evidence.
 
 ## 4. Verify and deliver
 
