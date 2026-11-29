@@ -15,3 +15,7 @@ Copy the entire `.github/skills/visual-communication/` directory into the same l
 The skill selects relevant examples from its schematic index. Bootstrap CSS is bundled locally; no packages need to be installed. The optional PowerShell [setup script](.github/skills/visual-communication/references/interactive-prototypes.md) creates a fresh isolated prototype folder with its own CSS and license. Inline rendering depends on the client; local previews are the fallback.
 
 [SVG template](.github/skills/visual-communication/templates/svg-boilerplate.svg) · [HTML template](.github/skills/visual-communication/templates/prototype-boilerplate.html) · [Examples](.github/skills/visual-communication/examples) · [Acceptance tests](.github/skills/visual-communication/tests/acceptance.md)
+
+## Future improvement
+
+- If click-through mockups and interactive prototypes become a larger focus, consider bundling the official, version-pinned Bootstrap JavaScript locally and loading it only when needed (e.g. for tabs, dropdowns and collapsible navigation). This could reduce custom interaction code. Currently the skill uses Bootstrap CSS and vanilla JavaScript only. Review security and any additional dependencies (including Popper for the full bundle) before adoption; keep prototypes offline. Not implemented.
