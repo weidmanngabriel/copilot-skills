@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="452" viewBox="0 0 800 452" role="img" aria-labelledby="title desc">
+<title id="title">Detail view</title>
+<desc id="desc">Static design draft using fictional records; current status precedes history.</desc>
+<style>
+/* Neutral fallback tokens: canvas #f5f6f8, surface #fff, ink #202936, muted #526071, line #d8dee5, accent #315c9b, good #176a45, warning #855700, danger #b42318. Replace consistently with project tokens. */
+.canvas{fill:#f5f6f8}.panel{fill:#fff;stroke:#d8dee5;stroke-width:1}.rule{stroke:#d8dee5;stroke-width:1}.field{fill:#fff;stroke:#b9c2ce;stroke-width:1}.head{fill:#f1f3f6}.primary{fill:#315c9b}.title{font:700 26px Arial,sans-serif;fill:#202936}.section{font:700 18px Arial,sans-serif;fill:#202936}.label{font:600 14px Arial,sans-serif;fill:#202936}.body{font:400 14px Arial,sans-serif;fill:#202936}.small{font:400 12px Arial,sans-serif;fill:#526071}.button{font:600 14px Arial,sans-serif;fill:#fff}.good{fill:#176a45}.warn{fill:#855700}.bad{fill:#b42318}.accent{fill:#315c9b}.icon{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<rect width="800" height="452" class="canvas"/>
+<text x="24" y="28" class="small" >DESIGN DRAFT · SAMPLE DATA</text>
+<rect x="24" y="44" width="752" height="384" rx="8" class="panel"/>
+<text x="48" y="77" class="small" >Contacts / Sample contact</text>
+<text x="48" y="112" class="title" >Sample contact</text>
+<text x="48" y="149" class="body" >Overview</text>
+<text x="137" y="149" class="label accent" >Permissions</text>
+<text x="241" y="149" class="body" >Activity</text>
+<path d="M48 162H752" class="rule"/>
+<path d="M137 162H218" stroke="#315c9b" stroke-width="3"/>
+<text x="48" y="194" class="section" >Current permissions</text>
+<rect x="594" y="173" width="158" height="36" rx="6" class="primary"/>
+<text x="673" y="196" class="button" text-anchor="middle">Add permission</text>
+<circle cx="61" cy="236" r="12" fill="none" stroke="#176a45" stroke-width="1.5"/>
+<text x="61" y="241" class="label good" text-anchor="middle">✓</text>
+<text x="84" y="231" class="label" >Workspace access</text>
+<text x="84" y="251" class="body good" >Valid until 31 May 2028</text>
+<text x="739" y="240" class="section" text-anchor="middle">›</text>
+<path d="M48 266H752" class="rule"/>
+<circle cx="61" cy="294" r="12" fill="none" stroke="#855700" stroke-width="1.5"/>
+<text x="61" y="299" class="label warn" text-anchor="middle">!</text>
+<text x="84" y="289" class="label" >Editor access</text>
+<text x="84" y="309" class="body warn" >Expires 15 Dec 2026</text>
+<text x="739" y="298" class="section" text-anchor="middle">›</text>
+<path d="M48 324H752" class="rule"/>
+<circle cx="61" cy="352" r="12" fill="none" stroke="#526071" stroke-width="1.5"/>
+<text x="61" y="357" class="label small" text-anchor="middle">–</text>
+<text x="84" y="347" class="label" >Admin access</text>
+<text x="84" y="367" class="body small" >Not granted</text>
+<text x="739" y="356" class="section" text-anchor="middle">›</text>
+<path d="M48 382H752" class="rule"/>
+<text x="48" y="409" class="label" >Show full history</text>
+<text x="739" y="409" class="body" text-anchor="middle">⌄</text>
+</svg>
