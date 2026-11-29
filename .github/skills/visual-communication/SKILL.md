@@ -11,11 +11,11 @@ Work in the user's language. Follow project instructions and approval boundaries
 
 - Chat: standalone SVG by default. Show inline if supported, otherwise link the actual local file or use an available preview. Do not assume native rendering or an IDE-specific window.
 - Maintained Markdown: Mermaid if readable, editable source is sufficient; SVG if precise layout, charts or graphical flexibility add value. Respect project conventions. Avoid maintaining equivalent versions.
-- Interactive prototype: standalone HTML/CSS with minimal JavaScript. Use [prototype rules](references/interactive-prototypes.md). No dependencies, live services or persistent writes for demonstrations.
+- Interactive prototype: local Bootstrap CSS + minimal vanilla JavaScript. Use the [setup script and prototype rules](references/interactive-prototypes.md); no new dependencies, live services or persistent data writes.
 
 ## 2. Choose a pattern
 
-Read only the useful sample(s) below and, when needed, one or more relevant guides: [diagrams](references/diagrams.md), [data visualization](references/data-visualization.md), [UI/UX](references/ui-ux.md), [HTML prototypes](references/interactive-prototypes.md). Simple visuals may need no additional guide. Sketches indicate structure, not prescribed styling. Adapt or combine patterns; do not load all samples.
+Read only the useful sample(s) below and, when needed, one or more relevant guides (always read HTML prototype rules for interactive work): [diagrams](references/diagrams.md), [data visualization](references/data-visualization.md), [UI/UX](references/ui-ux.md), [HTML prototypes](references/interactive-prototypes.md). Simple visuals may need no additional guide. Sketches indicate structure, not prescribed styling. Adapt or combine patterns; do not load all samples.
 
 | Need | Schematic | Source to open |
 | --- | --- | --- |

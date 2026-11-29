@@ -1,9 +1,26 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prototype starter</title>
-<style>:root{color-scheme:light dark;--bg:#f5f6f8;--surface:#fff;--ink:#202936;--muted:#526071;--line:#c7d0dc;--accent:#315c9b;--on:#fff;--good:#176a45;--warn:#855700;--bad:#b42318;--track:#e0e6ed}
-@media(prefers-color-scheme:dark){:root{--bg:#151b24;--surface:#202936;--ink:#f2f5f9;--muted:#b6c2d2;--line:#66778a;--accent:#9bbcf7;--on:#182234;--good:#84d6ae;--warn:#ffcb79;--bad:#ffa4a4;--track:#3b4758}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}main{max-width:860px;margin:auto;padding:24px 16px}h1{font-size:1.65rem;line-height:1.2;margin:8px 0}h2{font-size:1.15rem;margin:0 0 12px}p{margin:8px 0}.muted,small{color:var(--muted)}.panel{padding:20px;background:var(--surface);border:1px solid var(--line);border-radius:10px;margin-top:16px}.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px}label{display:grid;gap:4px;font-weight:600}input,select,button{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:9px 12px;min-width:0}button{cursor:pointer;min-height:42px}button.primary{background:var(--accent);color:var(--on);border-color:var(--accent)}button:disabled{opacity:.55;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.good{color:var(--good)}.warn{color:var(--warn)}.bad{color:var(--bad)}.metric{font-size:2rem;font-weight:700;line-height:1.2}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;text-align:left}th,td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:.875rem}dialog{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:12px;width:min(480px,calc(100% - 32px));padding:24px}dialog::backdrop{background:#0008}form{display:grid;gap:12px}.track{height:14px;background:var(--track);border-radius:4px;overflow:hidden}.bar{height:100%;background:var(--accent)}[hidden]{display:none!important}@media(max-width:480px){.panel{padding:14px}main{padding:16px 12px}}</style></head><body><main><small>INTERACTIVE PROTOTYPE · FICTIONAL DATA · NO PERSISTENCE</small><h1>Prototype starter</h1>
-<p class="muted">Replace this content with the question and interaction to review. The layout follows the system light or dark theme.</p>
-<section class="panel"><h2>Review scope</h2><p>Show the primary information first.</p><details><summary>Example of a working disclosure</summary><p>Secondary detail appears on demand.</p></details></section>
-<p class="muted">Prototype only. No external resources or writes.</p>
-</main></body></html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Prototype starter</title>
+  <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+  <script>const theme=matchMedia("(prefers-color-scheme: dark)");function setTheme(){document.documentElement.dataset.bsTheme=theme.matches?"dark":"light"}setTheme();theme.addEventListener("change",setTheme);</script>
+</head>
+<body class="bg-body-tertiary">
+<main class="container py-4" style="max-width: 960px">
+  <p class="small text-body-secondary mb-2">PROTOTYPE · FICTIONAL DATA · NO PERSISTENCE</p>
+  <h1 class="h3">Prototype starter</h1>
+  <p class="text-body-secondary">Replace the content below with the proposed interface.</p>
+  <!-- CONTENT: use Bootstrap classes; adapt only the relevant markup. -->
+  <section class="card mb-3">
+    <div class="card-body">
+      <h2 class="h5">Review scope <span class="badge text-bg-secondary">Draft</span></h2>
+      <p>Show the primary information first.</p>
+      <details><summary>Secondary details</summary><p class="mt-2 mb-0">Native disclosure; no library JavaScript needed.</p></details>
+    </div>
+  </section>
+  <p class="small text-body-secondary">Local demonstration only.</p>
+</main>
+</body>
+</html>

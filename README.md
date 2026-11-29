@@ -8,10 +8,10 @@ Reusable agent skills for GitHub Copilot and compatible coding agents.
 
 - SVG for chat diagrams, comparisons, charts and UI mockups.
 - Mermaid or SVG for maintainable Markdown documentation.
-- Standalone HTML for interactive prototypes.
+- Local Bootstrap-based HTML for interactive prototypes.
 
 Copy the entire `.github/skills/visual-communication/` directory into the same location in your project. Use a Copilot client that supports agent skills, or ask a compatible agent to read `SKILL.md` explicitly. Ask for a visual in ordinary language, for example: "Show the dependencies between these modules as a compact diagram."
 
-The skill selects relevant examples from its schematic index. No additional packages are required. Inline rendering depends on the client; local previews are the fallback.
+The skill selects relevant examples from its schematic index. Bootstrap CSS is bundled locally; no packages need to be installed. The optional [setup script](.github/skills/visual-communication/references/interactive-prototypes.md) creates a fresh isolated prototype folder with its own CSS and license. Inline rendering depends on the client; local previews are the fallback.
 
 [SVG template](.github/skills/visual-communication/templates/svg-boilerplate.svg) · [HTML template](.github/skills/visual-communication/templates/prototype-boilerplate.html) · [Examples](.github/skills/visual-communication/examples) · [Acceptance tests](.github/skills/visual-communication/tests/acceptance.md)
