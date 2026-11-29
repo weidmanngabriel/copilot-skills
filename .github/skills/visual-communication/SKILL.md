@@ -1,6 +1,6 @@
 ---
 name: visual-communication
-description: Explain ideas visually using SVG in chat, Mermaid or SVG in Markdown documentation, and HTML for interactive prototypes. Use for diagrams, architecture, workflows, comparisons, charts, timelines, visual explanations UI/UX mockups, forms, dashboards, navigation and conceptual discussions whenever a visual materially improves understanding.
+description: Explain ideas visually using SVG in chat, Mermaid or SVG in Markdown documentation, and HTML for interactive prototypes. Use for diagrams, architecture, workflows, comparisons, charts, timelines, visual explanations, UI/UX mockups, forms, dashboards, navigation and conceptual discussions whenever a visual materially improves understanding.
 ---
 
 # Visual communication
@@ -27,6 +27,10 @@ Make the subject easier to understand, not merely more decorative. Work in the u
 | What happens next? | Directed process flow with decisions and branches |
 | How do parts relate? | Architecture or relationship diagram with labeled interfaces |
 | How do alternatives compare? | Aligned rows or columns, shared units and scales |
+| What depends on what? | Directed dependency graph with explicit arrow meaning |
+| What contains what? | Component hierarchy with labeled containment |
+| What changed? | Before/after views using the same scope |
+| What is the current status? | Compact counts and proportional status summary |
 | When does something happen? | Timeline, milestones or duration bars with a consistent time scale |
 | How do quantities differ? | Bar chart for categories, line chart for trends, scatter plot for relationships |
 | What would the application look like? | UI mockup; see [UI/UX design](references/ui-ux.md) |
@@ -37,6 +41,7 @@ Make the subject easier to understand, not merely more decorative. Work in the u
 - Label arrows where their meaning is not obvious. Keep connectors clear of text and unrelated nodes. Use consistent node shapes, and differentiate boundaries or arrow types only when useful.
 - For charts, label units, time range and series as needed. Use a zero baseline for bars, honest scales and proportional lengths. Distinguish missing data from zero. Never invent actual data. Mark examples as illustrative and cite relevant sources when using factual data.
 - Prefer a compact visual with a short explanatory sentence to a crowded infographic. Split complex topics into separate views when necessary.
+- In a normal chat answer, use small, focused SVG panels as part of the explanation: place the visual near the paragraph it supports; combine comparisons, flows, dependency maps, status summaries or before/after views when they answer distinct questions. Do not recreate an entire application screen merely to explain a concept. Match the intended chat width, avoid repeated titles or decorative containers, and keep the prose independently useful.
 
 ## Load task-specific references
 
@@ -49,7 +54,7 @@ Read only the references needed for the current task, in addition to this entry 
 
 ## Generate standalone SVG
 
-- Start from the closest reference: [process flow](examples/process-flow.svg), [bar chart](examples/bar-chart.svg), [timeline](examples/timeline.svg), or the [UI mockup examples](references/ui-ux.md). Adapt rather than copy irrelevant content.
+- Start from the closest reference in the [diagram patterns](references/diagrams.md), [data patterns](references/data-visualization.md), or [UI mockups](references/ui-ux.md). Adapt and combine relevant patterns rather than copying irrelevant content.
 - Produce valid UTF-8 XML; escape text and attribute values; include namespace, explicit dimensions, matching viewBox, title and description. Use simple SVG primitives and embedded CSS with semantic classes and compatible literal colors. Keep the background opaque and text legible across IDE themes.
 - Choose dimensions according to content, typically 24 px outer padding and a 4/8 px spacing rhythm. Use readable text (typically 14–16 px at intended display size). Wrap long labels with explicit text lines; enlarge the canvas rather than shrinking the text.
 - Keep SVG passive and self-contained: no scripts, event handlers, foreignObject, external CSS, fonts, network resources or secrets.

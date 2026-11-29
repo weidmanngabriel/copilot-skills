@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="302" viewBox="0 0 640 302" role="img" aria-labelledby="title desc">
+<title id="title">Dependency tree</title>
+<desc id="desc">Application directly depends on UI library and data adapter. UI library depends on components; data adapter depends on HTTP client. Arrows point to required dependencies.</desc>
+<style>.bg{fill:#f5f6f8}.panel{fill:#fff;stroke:#d8dee5}.focus{fill:#eef3fa;stroke:#315c9b;stroke-width:1.5}.title{font:700 24px Arial,sans-serif;fill:#202936}.heading{font:700 18px Arial,sans-serif;fill:#202936}.label{font:600 15px Arial,sans-serif;fill:#202936}.body{font:400 14px Arial,sans-serif;fill:#202936}.muted{font:400 13px Arial,sans-serif;fill:#526071}.metric{font:700 34px Arial,sans-serif;fill:#202936}.line{stroke:#657589;fill:none;stroke-width:1.5;stroke-linejoin:round}.rule{stroke:#d8dee5;fill:none}.blue{fill:#315c9b}.green{fill:#176a45}.amber{fill:#855700}.gray{fill:#64748b}</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#657589"/></marker></defs>
+<rect width="640" height="302" class="bg"/>
+<text x="24" y="36" class="title" text-anchor="start">Dependency tree</text>
+<text x="24" y="60" class="muted" text-anchor="start">Illustrative package graph · arrow means “depends on”</text>
+<rect x="220" y="80" width="200" height="46" rx="8" class="focus"/>
+<text x="320" y="108" class="label" text-anchor="middle">Application</text>
+<path d="M320 126V144H164V164" class="line" marker-end="url(#arrow)"/>
+<path d="M320 144H476V164" class="line" marker-end="url(#arrow)"/>
+<rect x="64" y="164" width="200" height="46" rx="8" class="panel"/>
+<text x="164" y="192" class="label" text-anchor="middle">UI library</text>
+<rect x="376" y="164" width="200" height="46" rx="8" class="panel"/>
+<text x="476" y="192" class="label" text-anchor="middle">Data adapter</text>
+<path d="M164 210V244" class="line" marker-end="url(#arrow)"/>
+<path d="M476 210V244" class="line" marker-end="url(#arrow)"/>
+<rect x="64" y="244" width="200" height="42" rx="8" class="panel"/>
+<text x="164" y="270" class="label" text-anchor="middle">Components</text>
+<rect x="376" y="244" width="200" height="42" rx="8" class="panel"/>
+<text x="476" y="270" class="label" text-anchor="middle">HTTP client</text>
+</svg>
