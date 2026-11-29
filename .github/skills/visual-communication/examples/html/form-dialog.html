@@ -1,14 +1,45 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Permission editor</title>
-<style>:root{color-scheme:light dark;--bg:#f5f6f8;--surface:#fff;--ink:#202936;--muted:#526071;--line:#c7d0dc;--accent:#315c9b;--on:#fff;--good:#176a45;--warn:#855700;--bad:#b42318;--track:#e0e6ed}
-@media(prefers-color-scheme:dark){:root{--bg:#151b24;--surface:#202936;--ink:#f2f5f9;--muted:#b6c2d2;--line:#66778a;--accent:#9bbcf7;--on:#182234;--good:#84d6ae;--warn:#ffcb79;--bad:#ffa4a4;--track:#3b4758}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}main{max-width:860px;margin:auto;padding:24px 16px}h1{font-size:1.65rem;line-height:1.2;margin:8px 0}h2{font-size:1.15rem;margin:0 0 12px}p{margin:8px 0}.muted,small{color:var(--muted)}.panel{padding:20px;background:var(--surface);border:1px solid var(--line);border-radius:10px;margin-top:16px}.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px}label{display:grid;gap:4px;font-weight:600}input,select,button{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:9px 12px;min-width:0}button{cursor:pointer;min-height:42px}button.primary{background:var(--accent);color:var(--on);border-color:var(--accent)}button:disabled{opacity:.55;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.good{color:var(--good)}.warn{color:var(--warn)}.bad{color:var(--bad)}.metric{font-size:2rem;font-weight:700;line-height:1.2}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;text-align:left}th,td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:.875rem}dialog{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:12px;width:min(480px,calc(100% - 32px));padding:24px}dialog::backdrop{background:#0008}form{display:grid;gap:12px}.track{height:14px;background:var(--track);border-radius:4px;overflow:hidden}.bar{height:100%;background:var(--accent)}[hidden]{display:none!important}@media(max-width:480px){.panel{padding:14px}main{padding:16px 12px}}</style></head><body><main><small>INTERACTIVE PROTOTYPE · FICTIONAL DATA · NO PERSISTENCE</small><h1>Permission editor</h1>
-<p class="muted">Try opening the form, choosing a date range, cancelling or saving a temporary record.</p>
-<section class="panel"><div class="row"><button type="button" class="primary" id="open">Add permission</button></div><p id="result" role="status">No temporary permission saved.</p></section>
-<dialog id="editor" aria-labelledby="dialog-title"><h2 id="dialog-title">Add permission</h2><form id="form"><label>Role<select id="role"><option>Editor</option><option>Reviewer</option></select></label><div class="grid"><label>Valid from<input id="from" type="date" required></label><label>Valid until<input id="until" type="date" required aria-describedby="error"></label></div><p id="error" class="bad" role="status"></p><div class="row"><button type="button" id="cancel">Cancel</button><button type="submit" class="primary">Save temporarily</button></div></form></dialog>
-</main><script>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Permission editor</title>
+  <link rel="stylesheet" href="../../templates/bootstrap/bootstrap.min.css">
+  <script>const theme=matchMedia("(prefers-color-scheme: dark)");function setTheme(){document.documentElement.dataset.bsTheme=theme.matches?"dark":"light"}setTheme();theme.addEventListener("change",setTheme);</script>
+</head>
+<body class="bg-body-tertiary">
+<main class="container py-4" style="max-width: 960px">
+  <p class="small text-body-secondary mb-2">PROTOTYPE · FICTIONAL DATA · NO PERSISTENCE</p>
+  <h1 class="h3">Permission editor</h1>
+  <p class="text-body-secondary">Choose a date range, cancel or save a temporary record.</p>
+  <section class="card"><div class="card-body">
+    <button type="button" class="btn btn-primary mb-3" id="open">Add permission</button>
+    <p id="result" role="status" class="mb-0">No temporary permission saved.</p>
+  </div></section>
+  <dialog id="editor" aria-labelledby="dialog-title" class="bg-body text-body border rounded-3 p-4 shadow" style="width:min(480px,calc(100% - 32px))">
+    <h2 id="dialog-title" class="h5">Add permission</h2>
+    <form id="form">
+      <div class="mb-3"><label class="form-label" for="role">Role</label><select class="form-select" id="role"><option>Editor</option><option>Reviewer</option></select></div>
+      <div class="row g-3 mb-3">
+        <div class="col-sm"><label class="form-label" for="from">Valid from</label><input class="form-control" id="from" type="date" required></div>
+        <div class="col-sm"><label class="form-label" for="until">Valid until</label><input class="form-control" id="until" type="date" required aria-describedby="error"></div>
+      </div>
+      <p id="error" class="text-danger" role="status"></p>
+      <div class="d-flex flex-wrap gap-2 justify-content-end"><button type="button" class="btn btn-outline-secondary" id="cancel">Cancel</button><button type="submit" class="btn btn-primary">Save temporarily</button></div>
+    </form>
+  </dialog>
+</main>
+<script>
 const editor=document.querySelector("#editor"),form=document.querySelector("#form"),from=document.querySelector("#from"),until=document.querySelector("#until"),error=document.querySelector("#error"),openButton=document.querySelector("#open");
-function validate(){const invalid=!!(from.value&&until.value&&until.value<from.value);until.setCustomValidity(invalid?"End date must not precede start date.":"");until.setAttribute("aria-invalid",String(invalid));error.textContent=invalid?"End date must not precede start date.":"";return !invalid}
-from.addEventListener("input",validate);until.addEventListener("input",validate);openButton.addEventListener("click",()=>{form.reset();validate();editor.showModal()});document.querySelector("#cancel").addEventListener("click",()=>editor.close());editor.addEventListener("close",()=>openButton.focus());
+function validate(){
+  const invalid=!!(from.value&&until.value&&until.value<from.value);
+  const message=invalid?"End date must not precede start date.":"";
+  until.setCustomValidity(message);until.setAttribute("aria-invalid",String(invalid));until.classList.toggle("is-invalid",invalid);error.textContent=message;return !invalid;
+}
+from.addEventListener("input",validate);until.addEventListener("input",validate);
+openButton.addEventListener("click",()=>{form.reset();validate();editor.showModal()});
+document.querySelector("#cancel").addEventListener("click",()=>editor.close());editor.addEventListener("close",()=>openButton.focus());
 form.addEventListener("submit",event=>{event.preventDefault();if(!validate()||!form.reportValidity())return;document.querySelector("#result").textContent="Temporary record: "+document.querySelector("#role").value+" · "+from.value+" to "+until.value;editor.close()});
-</script></body></html>
+</script>
+</body>
+</html>

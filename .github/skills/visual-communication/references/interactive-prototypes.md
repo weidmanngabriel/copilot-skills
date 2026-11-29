@@ -1,9 +1,21 @@
 # Interactive prototypes
 
-Select a matching example or the HTML starter from the [pattern index](../SKILL.md). Open locally in a browser; GitHub source view is not a working preview.
+Use the existing Bootstrap 5.3.9 CSS and standard HTML/JavaScript. No npm, build, CDN, Bootstrap JS or Popper. Do not read or regenerate the minified CSS; copy it unchanged.
 
-- Identify the interaction and success criteria. Use a single self-contained HTML file with embedded CSS, standard controls and minimal JavaScript; keep it separate from application code.
-- Use semantic HTML, native form validation, explicit labels, visible focus and accessible status messages. Honor system light/dark mode and verified project design tokens. Use textContent for dynamic text.
-- Use synthetic in-memory state; derive counts and charts from the same data. No external resources, credentials, tracking, network calls or persistent storage. Implement every claimed interaction or clearly mark out-of-scope controls.
-- Show relevant initial, success, empty, invalid and error states. Test keyboard access, focus, controls and narrow/wide layouts in both themes; reload resets temporary state.
-- Deliver a local HTML file with opening instructions; preserve an agreed prototype or its relevant states only as requested or required. For sample smoke tests see [acceptance cases](../tests/acceptance.md).
+## Start a prototype
+
+With permission to create files, choose an existing output parent outside application code (a temporary location for discussion). From the skill directory run:
+
+```sh
+python3 scripts/new-prototype.py /path/to/output-parent --name review --template table
+```
+
+Use `python` or `py -3` on systems where appropriate. Templates: `starter`, `table`, `dialog`, `dashboard`. Each call creates a fresh uniquely suffixed directory atomically, even in parallel sessions, and prints its index.html path. Never reuse or overwrite another prototype; iterate on the current session's own file only. If Python is unavailable, manually create a new unique directory, copy the selected HTML as index.html and the local templates/bootstrap directory beside it; change the examples' ../../templates/bootstrap/ href prefix to bootstrap/. Keep the MIT license with the CSS. For a single-file delivery, inline the local CSS mechanically (preserve license); never generate it in chat.
+
+## Build
+
+- Edit only the task-specific markup and interactions in the copied file. Use Bootstrap classes: `container`, `row g-3`, `col-sm`, `card card-body`, `btn btn-primary`, `btn btn-outline-secondary`, `form-label`, `form-control`, `form-select`, `table table-hover`, `table-responsive`, `badge text-bg-success`, `alert alert-info`, `progress progress-bar`, `d-flex gap-2`. Prefer standard controls; native details/dialog and minimal JavaScript for interaction. Do not use Bootstrap JS-dependent attributes as if they work.
+- Preserve the system color theme setup; use verified project tokens if needed, minimal local overrides. Semantic HTML, explicit labels, visible focus, native validation, accessible status messages. Use textContent for dynamic text.
+- Use synthetic in-memory state; derive counts and charts from the same data. No credentials, tracking, live calls or persistent storage. Implement claimed interactions, mark out-of-scope controls; show relevant empty, invalid and error states.
+- Test keyboard access, focus, controls and narrow/wide layouts in both themes. Reload resets temporary state. Link the generated index.html (keep the CSS beside it). GitHub source view is not an interactive preview. Save agreed artifacts only as authorized; see [acceptance tests](../tests/acceptance.md).
+- For version and provenance see [local Bootstrap asset](../templates/bootstrap/README.md).

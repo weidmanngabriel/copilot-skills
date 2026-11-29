@@ -1,13 +1,36 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Delivery dashboard</title>
-<style>:root{color-scheme:light dark;--bg:#f5f6f8;--surface:#fff;--ink:#202936;--muted:#526071;--line:#c7d0dc;--accent:#315c9b;--on:#fff;--good:#176a45;--warn:#855700;--bad:#b42318;--track:#e0e6ed}
-@media(prefers-color-scheme:dark){:root{--bg:#151b24;--surface:#202936;--ink:#f2f5f9;--muted:#b6c2d2;--line:#66778a;--accent:#9bbcf7;--on:#182234;--good:#84d6ae;--warn:#ffcb79;--bad:#ffa4a4;--track:#3b4758}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}main{max-width:860px;margin:auto;padding:24px 16px}h1{font-size:1.65rem;line-height:1.2;margin:8px 0}h2{font-size:1.15rem;margin:0 0 12px}p{margin:8px 0}.muted,small{color:var(--muted)}.panel{padding:20px;background:var(--surface);border:1px solid var(--line);border-radius:10px;margin-top:16px}.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px}label{display:grid;gap:4px;font-weight:600}input,select,button{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:9px 12px;min-width:0}button{cursor:pointer;min-height:42px}button.primary{background:var(--accent);color:var(--on);border-color:var(--accent)}button:disabled{opacity:.55;cursor:not-allowed}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.good{color:var(--good)}.warn{color:var(--warn)}.bad{color:var(--bad)}.metric{font-size:2rem;font-weight:700;line-height:1.2}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;text-align:left}th,td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:.875rem}dialog{background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:12px;width:min(480px,calc(100% - 32px));padding:24px}dialog::backdrop{background:#0008}form{display:grid;gap:12px}.track{height:14px;background:var(--track);border-radius:4px;overflow:hidden}.bar{height:100%;background:var(--accent)}[hidden]{display:none!important}@media(max-width:480px){.panel{padding:14px}main{padding:16px 12px}}</style></head><body><main><small>INTERACTIVE PROTOTYPE · FICTIONAL DATA · NO PERSISTENCE</small><h1>Delivery dashboard</h1>
-<p class="muted">Illustrative periods. Changing the period updates the counts and the chart together.</p>
-<section class="panel"><label>Period<select id="period"><option value="week">This week</option><option value="month">This month</option></select></label><div class="grid" style="margin-top:16px"><div><small>Completed</small><div id="complete" class="metric good"></div></div><div><small>In progress</small><div id="progress" class="metric warn"></div></div><div><small>Open</small><div id="open-count" class="metric"></div></div></div><p id="total" role="status"></p></section>
-<section class="panel"><h2>Tasks by status</h2><p class="muted">Bar lengths represent the share of the selected period's total.</p><div id="chart"></div></section>
-</main><script>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Delivery dashboard</title>
+  <link rel="stylesheet" href="../../templates/bootstrap/bootstrap.min.css">
+  <script>const theme=matchMedia("(prefers-color-scheme: dark)");function setTheme(){document.documentElement.dataset.bsTheme=theme.matches?"dark":"light"}setTheme();theme.addEventListener("change",setTheme);</script>
+</head>
+<body class="bg-body-tertiary">
+<main class="container py-4" style="max-width: 960px">
+  <p class="small text-body-secondary mb-2">PROTOTYPE · FICTIONAL DATA · NO PERSISTENCE</p>
+  <h1 class="h3">Delivery dashboard</h1>
+  <p class="text-body-secondary">Illustrative periods. Changing the period updates the counts and chart together.</p>
+  <section class="card mb-3"><div class="card-body">
+    <label class="form-label" for="period">Period</label><select id="period" class="form-select mb-3"><option value="week">This week</option><option value="month">This month</option></select>
+    <div class="row g-3">
+      <div class="col"><small class="text-body-secondary">Completed</small><div id="complete" class="h2 text-success mb-0"></div></div>
+      <div class="col"><small class="text-body-secondary">In progress</small><div id="progress" class="h2 mb-0"></div></div>
+      <div class="col"><small class="text-body-secondary">Open</small><div id="open-count" class="h2 mb-0"></div></div>
+    </div><p id="total" role="status" class="mb-0 mt-3"></p>
+  </div></section>
+  <section class="card"><div class="card-body"><h2 class="h5">Tasks by status</h2><p class="text-body-secondary">Bar lengths represent the share of the selected period's total.</p><div id="chart"></div></div></section>
+</main>
+<script>
 const periods={week:[24,8,3],month:[68,24,8]},labels=["Completed","In progress","Open"],period=document.querySelector("#period"),chart=document.querySelector("#chart");
-function render(){const values=periods[period.value],total=values.reduce((a,b)=>a+b,0);["complete","progress","open-count"].forEach((id,i)=>document.getElementById(id).textContent=values[i]);document.querySelector("#total").textContent=total+" tasks in selected period";chart.replaceChildren();values.forEach((n,i)=>{const label=document.createElement("p");label.textContent=labels[i]+": "+n+" / "+total;const track=document.createElement("div");track.className="track";track.setAttribute("aria-hidden","true");const bar=document.createElement("div");bar.className="bar";bar.style.width=(total?n/total*100:0)+"%";track.append(bar);chart.append(label,track)})}
+function render(){
+  const values=periods[period.value],total=values.reduce((a,b)=>a+b,0);
+  ["complete","progress","open-count"].forEach((id,i)=>document.getElementById(id).textContent=values[i]);
+  document.querySelector("#total").textContent=total+" tasks in selected period";chart.replaceChildren();
+  values.forEach((n,i)=>{const label=document.createElement("p");label.className="mb-1 mt-3";label.textContent=labels[i]+": "+n+" / "+total;const track=document.createElement("div");track.className="progress";track.setAttribute("aria-hidden","true");const bar=document.createElement("div");bar.className="progress-bar";bar.style.width=(total?n/total*100:0)+"%";track.append(bar);chart.append(label,track)});
+}
 period.addEventListener("change",render);render();
-</script></body></html>
+</script>
+</body>
+</html>
