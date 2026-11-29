@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="340" viewBox="0 0 680 340" role="img" aria-labelledby="title desc">
+<title id="title">Category comparison</title><desc id="desc">Illustrative task counts: Plan 12, Build 24, Review 18, Release 6. Bars start at zero.</desc>
+<style>.bg{fill:#f5f6f8}.panel{fill:#fff;stroke:#d8dee5}.title{font:700 24px Arial,sans-serif;fill:#202936}.label{font:600 15px Arial,sans-serif;fill:#202936}.body{font:400 14px Arial,sans-serif;fill:#202936}.muted{font:400 13px Arial,sans-serif;fill:#526071}.line{stroke:#a9b4c2;fill:none;stroke-width:1.5}.grid{stroke:#d8dee5;stroke-width:1}.accent{fill:#315c9b}.bar{fill:#8299b8}.outline{fill:#eef3fa;stroke:#315c9b;stroke-width:1.5}</style>
+<rect width="680" height="340" class="bg"/>
+<text x="24" y="36" class="title" >Tasks by stage</text>
+<text x="24" y="60" class="muted" >Illustrative data · count of tasks</text>
+<path d="M148 82V282" class="grid"/><text x="148" y="304" class="muted" text-anchor="middle">0</text>
+<path d="M262 82V282" class="grid"/><text x="262" y="304" class="muted" text-anchor="middle">6</text>
+<path d="M376 82V282" class="grid"/><text x="376" y="304" class="muted" text-anchor="middle">12</text>
+<path d="M490 82V282" class="grid"/><text x="490" y="304" class="muted" text-anchor="middle">18</text>
+<path d="M604 82V282" class="grid"/><text x="604" y="304" class="muted" text-anchor="middle">24</text>
+<text x="24" y="112" class="label" >Plan</text><rect x="148" y="92" width="228" height="28" rx="3" class="bar"/><text x="386" y="111" class="label" >12</text>
+<text x="24" y="161" class="label" >Build</text><rect x="148" y="141" width="456" height="28" rx="3" class="accent"/><text x="614" y="160" class="label" >24</text>
+<text x="24" y="210" class="label" >Review</text><rect x="148" y="190" width="342" height="28" rx="3" class="bar"/><text x="500" y="209" class="label" >18</text>
+<text x="24" y="259" class="label" >Release</text><rect x="148" y="239" width="114" height="28" rx="3" class="bar"/><text x="272" y="258" class="label" >6</text>
+</svg>
