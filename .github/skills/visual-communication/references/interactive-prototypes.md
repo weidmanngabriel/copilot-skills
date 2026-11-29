@@ -6,11 +6,11 @@ Use the existing Bootstrap 5.3.9 CSS and standard HTML/JavaScript. No npm, build
 
 With permission to create files, choose an existing output parent outside application code (a temporary location for discussion). From the skill directory run:
 
-```sh
-python3 scripts/new-prototype.py /path/to/output-parent --name review --template table
+```powershell
+& ./scripts/new-prototype.ps1 -OutputParent 'C:\Temp\mockups' -Name review -Template table
 ```
 
-Use `python` or `py -3` on systems where appropriate. Templates: `starter`, `table`, `dialog`, `dashboard`. Each call creates a fresh uniquely suffixed directory atomically, even in parallel sessions, and prints its index.html path. Never reuse or overwrite another prototype; iterate on the current session's own file only. If Python is unavailable, manually create a new unique directory, copy the selected HTML as index.html and the local templates/bootstrap directory beside it; change the examples' ../../templates/bootstrap/ href prefix to bootstrap/. Keep the MIT license with the CSS. For a single-file delivery, inline the local CSS mechanically (preserve license); never generate it in chat.
+Run in Windows PowerShell 5.1 or PowerShell 7+ (`pwsh`). Choose the actual existing output parent. Templates: `starter`, `table`, `dialog`, `dashboard`. Each call creates a fresh GUID-suffixed directory without overwrite, even in parallel sessions, and prints its index.html path. Never reuse or overwrite another prototype; iterate on the current session's own file only. If PowerShell is unavailable, manually create a new unique directory, copy the selected HTML as index.html and the local templates/bootstrap directory beside it; change the examples' ../../templates/bootstrap/ href prefix to bootstrap/. Keep the MIT license with the CSS. For a single-file delivery, inline the local CSS mechanically (preserve license); never generate it in chat.
 
 ## Build
 
