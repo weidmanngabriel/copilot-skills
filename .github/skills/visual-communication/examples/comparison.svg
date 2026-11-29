@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-labelledby="title desc">
+<title id="title">Build or reuse?</title>
+<desc id="desc">Illustrative comparison of custom implementation and existing library along the same three criteria.</desc>
+<style>.bg{fill:#f5f6f8}.panel{fill:#fff;stroke:#d8dee5}.focus{fill:#eef3fa;stroke:#315c9b;stroke-width:1.5}.title{font:700 24px Arial,sans-serif;fill:#202936}.heading{font:700 18px Arial,sans-serif;fill:#202936}.label{font:600 15px Arial,sans-serif;fill:#202936}.body{font:400 14px Arial,sans-serif;fill:#202936}.muted{font:400 13px Arial,sans-serif;fill:#526071}.metric{font:700 34px Arial,sans-serif;fill:#202936}.line{stroke:#657589;fill:none;stroke-width:1.5;stroke-linejoin:round}.rule{stroke:#d8dee5;fill:none}.blue{fill:#315c9b}.green{fill:#176a45}.amber{fill:#855700}.gray{fill:#64748b}</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#657589"/></marker></defs>
+<rect width="720" height="300" class="bg"/>
+<text x="24" y="36" class="title" text-anchor="start">Build or reuse?</text>
+<text x="24" y="60" class="muted" text-anchor="start">Two alternatives · same criteria · no universal winner</text>
+<rect x="24" y="80" width="328" height="188" rx="8" class="panel"/>
+<rect x="368" y="80" width="328" height="188" rx="8" class="panel"/>
+<text x="42" y="110" class="heading" text-anchor="start">Build in-house</text>
+<text x="386" y="110" class="heading" text-anchor="start">Reuse a library</text>
+<path d="M42 122h292" class="rule"/>
+<path d="M386 122h292" class="rule"/>
+<text x="42" y="142" class="muted" text-anchor="start">Control</text>
+<text x="386" y="142" class="muted" text-anchor="start">Control</text>
+<text x="42" y="161" class="label" text-anchor="start">Full control</text>
+<text x="386" y="161" class="label" text-anchor="start">Library constraints</text>
+<text x="42" y="187" class="muted" text-anchor="start">Initial effort</text>
+<text x="386" y="187" class="muted" text-anchor="start">Initial effort</text>
+<text x="42" y="206" class="label" text-anchor="start">Higher effort</text>
+<text x="386" y="206" class="label" text-anchor="start">Lower effort</text>
+<text x="42" y="232" class="muted" text-anchor="start">Maintenance</text>
+<text x="386" y="232" class="muted" text-anchor="start">Maintenance</text>
+<text x="42" y="251" class="label" text-anchor="start">Own implementation</text>
+<text x="386" y="251" class="label" text-anchor="start">Track upstream changes</text>
+<text x="24" y="289" class="muted" text-anchor="start">Choose according to requirements, risk and total maintenance cost.</text>
+</svg>
