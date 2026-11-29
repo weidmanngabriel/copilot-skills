@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" role="img" aria-labelledby="title desc">
+<title id="title">UI mockup template</title>
+<desc id="desc">Replace placeholders with the actual task and representative synthetic values.</desc>
+<style>
+/* Neutral fallback tokens: canvas #f5f6f8, surface #fff, ink #202936, muted #526071, line #d8dee5, accent #315c9b, good #176a45, warning #855700, danger #b42318. Replace consistently with project tokens. */
+.canvas{fill:#f5f6f8}.panel{fill:#fff;stroke:#d8dee5;stroke-width:1}.rule{stroke:#d8dee5;stroke-width:1}.field{fill:#fff;stroke:#b9c2ce;stroke-width:1}.head{fill:#f1f3f6}.primary{fill:#315c9b}.title{font:700 26px Arial,sans-serif;fill:#202936}.section{font:700 18px Arial,sans-serif;fill:#202936}.label{font:600 14px Arial,sans-serif;fill:#202936}.body{font:400 14px Arial,sans-serif;fill:#202936}.small{font:400 12px Arial,sans-serif;fill:#526071}.button{font:600 14px Arial,sans-serif;fill:#fff}.good{fill:#176a45}.warn{fill:#855700}.bad{fill:#b42318}.accent{fill:#315c9b}.icon{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<rect width="800" height="360" class="canvas"/>
+<text x="24" y="28" class="small" >DESIGN DRAFT · SAMPLE DATA</text>
+<rect x="24" y="44" width="752" height="292" rx="8" class="panel"/>
+<text x="48" y="84" class="title" >Page title</text>
+<text x="48" y="111" class="small" >Short context or scope</text>
+<rect x="592" y="64" width="160" height="36" rx="6" class="primary"/>
+<text x="672" y="87" class="button" text-anchor="middle">Primary action</text>
+<path d="M48 128H752" class="rule"/>
+<text x="48" y="158" class="section" >Section heading</text>
+<rect x="48" y="174" width="704" height="40" rx="6" class="field"/>
+<text x="64" y="199" class="small" >Search or input label …</text>
+<text x="48" y="247" class="label" >Item label</text>
+<text x="752" y="247" class="body good" text-anchor="end">Active</text>
+<path d="M48 262H752" class="rule"/>
+<text x="48" y="295" class="body" >Secondary details</text>
+<text x="752" y="295" class="body" text-anchor="end">⌄</text>
+</svg>
