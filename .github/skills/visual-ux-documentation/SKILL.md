@@ -29,7 +29,7 @@ Turn a UX requirement into a clear visual proposal that the user can review befo
 
 1. For static UI concepts, create a standalone SVG mockup by default. If an existing approved design can be exported, preserve that design rather than redrawing it.
 2. If direct export is unavailable, reconstruct the reviewed layout faithfully as a self-contained SVG (preferred for editable static UI mockups), or PNG when an actual screenshot is more appropriate. Label reconstructed mockups honestly; they are not exact screenshots.
-3. Use Mermaid for flows, data relationships and architecture diagrams when appropriate; do not force detailed UI mockups into Mermaid.
+3. Follow the [visual-communication skill](../visual-communication/SKILL.md): use SVG for chat visuals; in maintained Markdown choose Mermaid when its editable source suffices, or SVG when precise layout and visual flexibility matter. Do not force detailed UI mockups into Mermaid.
 4. If the project already has a suitable browser screenshot or rendering tool, reuse it. No new dependencies, external services, fonts or build changes are required for a basic SVG.
 
 ### Self-contained SVG recipe
@@ -54,7 +54,7 @@ These are generic visual references with fictional data, not feature requirement
 
 - For static UI concepts, produce a real standalone `mockup.svg` (or named view files such as `overview.svg`, `detail.svg`, `dialog.svg`) rather than only explaining the design or pasting source code in chat. Provide links to the files and a short rationale.
 - Use SVG as the default regardless of IDE; do not assume a special chat renderer or Agents Window. Open the file in an available SVG preview or browser for review.
-- Use HTML only when working interactions or responsive behavior are material to the review; use Mermaid for actual process/architecture diagrams. Static SVG controls illustrate states; they are not functional.
+- Use HTML only when working interactions or responsive behavior are material to the review; for maintained Markdown choose Mermaid or SVG according to readability, editability and visual needs. Static SVG controls illustrate states; they are not functional.
 - Use a consistent 4/8 px spacing rhythm, typically 24 px outer padding, 24–28 px page titles, 16–18 px section headings, 14–16 px body text and 12 px secondary captions at a 1:1 desktop view. Adapt canvas size to content; do not shrink text to fit.
 - Keep one main accent and semantic status colors. Prefer explicit text labels alongside symbols and color. Give related controls equal height, align table columns and text baselines, and leave enough width for real labels.
 - Embed a small CSS style block with named semantic classes and a documented palette (see template). Prefer simple SVG properties and literal color fallbacks for renderer compatibility; if using CSS variables, verify them in the intended preview. No external CSS, fonts, JavaScript, foreignObject or network resources.
@@ -77,6 +77,8 @@ These are generic visual references with fictional data, not feature requirement
 - Iterate on feedback. Preserve the latest agreed design rather than accumulating obsolete versions; use Git history for previous variants.
 
 ## 5. Persist the result
+
+- During discussion, use temporary/local previews; persist the agreed design only when requested or required by repository rules. Do not commit every visual draft.
 
 - Follow the repository's documentation structure. Prefer an existing feature document; otherwise use `docs/features/<feature>-ux.md` if consistent with the project. Place images in its adjacent `assets/` directory.
 - Embed each visual directly in Markdown with meaningful alt text and relative paths, not just links. Add a short explanation of the important interaction, design status, assumptions, and open questions.
