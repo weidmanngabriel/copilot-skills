@@ -11,8 +11,11 @@ Choose the closest reference pattern or combine a few into a compact visual expl
 | [Architecture](../examples/architecture.svg) | Interfaces and system boundaries |
 | [Before/after](../examples/before-after.svg) | Changes in structure or design |
 | [Component hierarchy](../examples/component-hierarchy.svg) | Parent-child containment |
+| [Narrow decision flow](../examples/svg/narrow-flow.svg) | Chat-sized vertical branch and retry |
+| [Shared dependency](../examples/svg/shared-dependency.svg) | Multiple paths converge on one node |
+| [Mermaid in Markdown](../examples/mermaid/review-flow.md) | Editable documentation source |
 
- For format selection, follow [SKILL.md](../SKILL.md): SVG in chat, Mermaid or SVG in maintained Markdown.
+For format selection, follow [SKILL.md](../SKILL.md): SVG in chat, Mermaid or SVG in maintained Markdown.
 
 - Choose the relationship before the layout: sequence, branching decision, hierarchy, dependency, boundary, or time. Use consistent shapes for equivalent concepts and label interfaces and ambiguous arrows.
 - For process flows, show meaningful branches and termination or retry conditions; use clear direction and avoid crossings. For architecture, distinguish components, trust or deployment boundaries and actual versus proposed links; do not invent topology.
