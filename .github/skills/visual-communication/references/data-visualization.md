@@ -1,6 +1,6 @@
 # Data visualization
 
-Use [bar chart](../examples/bar-chart.svg) [metrics overview](../examples/metrics-overview.svg) and [compact summary](../examples/svg/compact-summary.svg) as neutral references. Follow the common SVG and review rules in [SKILL.md](../SKILL.md).
+Use [bar chart](../examples/bar-chart.svg), [metrics overview](../examples/metrics-overview.svg) and [compact summary](../examples/svg/compact-summary.svg) as neutral references. Follow the common SVG and review rules in [SKILL.md](../SKILL.md).
 
 | Question | Preferred form |
 | --- | --- |

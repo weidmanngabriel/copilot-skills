@@ -20,20 +20,33 @@ Make the subject easier to understand, not merely more decorative. Work in the u
 - Use HTML with CSS and JavaScript for actual interaction, navigation, responsive behavior, or functional controls. Use local synthetic data and clearly label prototypes; do not connect live systems or introduce dependencies, external requests or persistent writes without approval.
 - Do not force a visual into every answer. Plain text or a simple table is often better.
 
-## Design for the question
+## Choose a pattern before reading samples
 
-| Question | Useful form |
-| --- | --- |
-| What happens next? | Directed process flow with decisions and branches |
-| How do parts relate? | Architecture or relationship diagram with labeled interfaces |
-| How do alternatives compare? | Aligned rows or columns, shared units and scales |
-| What depends on what? | Directed dependency graph with explicit arrow meaning |
-| What contains what? | Component hierarchy with labeled containment |
-| What changed? | Before/after views using the same scope |
-| What is the current status? | Compact counts and proportional status summary |
-| When does something happen? | Timeline, milestones or duration bars with a consistent time scale |
-| How do quantities differ? | Bar chart for categories, line chart for trends, scatter plot for relationships |
-| What would the application look like? | UI mockup; see [UI/UX design](references/ui-ux.md) |
+Use this compact ASCII index to select the layout. The sketches indicate structure, not final styling. Read only the matching sample(s) and relevant reference guide; do not load the entire example library. Adapt or combine patterns if the question warrants it. A short plain-text answer needs no sample.
+
+| Need | Schematic | Source to open |
+| --- | --- | --- |
+| Compare options | `[A] [B] : same rows` | [Comparison](examples/comparison.svg) |
+| Show change | `[Before] -> [After]` | [Before/after](examples/before-after.svg) |
+| Process / decision | `A -> ? -> B / retry` | [Flow](examples/process-flow.svg), [narrow flow](examples/svg/narrow-flow.svg) |
+| Dependencies | `App -> A, B -> shared` | [Tree](examples/dependency-tree.svg), [shared graph](examples/svg/shared-dependency.svg) |
+| Containment | `Parent / Child A / Child B` | [Hierarchy](examples/component-hierarchy.svg) |
+| System architecture | `[Client] -> [API : DB]` | [Architecture](examples/architecture.svg) |
+| Timeline | `A: ==== / B:  ==== ` | [Timeline](examples/timeline.svg) |
+| Category quantities | `A ### / B ######` | [Bar chart](examples/bar-chart.svg) |
+| Trend / correlation | `y: /\/ or . : .` | [Chart selection](references/data-visualization.md) |
+| Status summary | `9 done / 3 open / [###-]` | [Compact summary](examples/svg/compact-summary.svg), [metrics](examples/metrics-overview.svg) |
+| Record detail | `Title / current state / history v` | [Detail](examples/svg/detail-view.svg) |
+| List / management | `Search / filters / rows` | [Table](examples/svg/table-view.svg) |
+| Edit / validation | `Label [field] / error / Save` | [Dialog](examples/svg/form-dialog.svg) |
+| New UI skeleton | `Title / action / content` | [SVG template](templates/svg-boilerplate.svg) |
+| Editable Markdown flow | `A -> ? -> B` | [Mermaid](examples/mermaid/review-flow.md) |
+| HTML starting point | `Title / section / details v` | [HTML starter](templates/prototype-boilerplate.html) |
+| Interactive search / filter | `[search] [filter v] -> rows` | [Filterable table](examples/html/filterable-table.html) |
+| Interactive form | `Open -> [fields] -> Save/Cancel` | [HTML dialog](examples/html/form-dialog.html) |
+| Interactive dashboard | `[period v] -> counts + bars` | [Dashboard](examples/html/dashboard.html) |
+
+## Design for the question
 
 - Identify the primary message, the audience and the relationship that matters. Remove elements that do not help answer the question.
 - Establish a natural reading order. Align edges, labels and baselines; group related elements through proximity and spacing before adding borders. Keep typography restrained and consistent.
@@ -45,7 +58,7 @@ Make the subject easier to understand, not merely more decorative. Work in the u
 
 ## Load task-specific references
 
-For visual work, read the visual design guide and the task-specific references needed for the current task, in addition to this entry point:
+For visual work, read the visual design guide and only the task-specific references and examples selected above. Do not load all samples by default:
 
 - [Visual design](references/visual-design.md) — read for hierarchy, chat-sized layouts, contrast and composition.
 - [SVG patterns](references/svg-patterns.md) — read for reusable compact graphics and composable building blocks.

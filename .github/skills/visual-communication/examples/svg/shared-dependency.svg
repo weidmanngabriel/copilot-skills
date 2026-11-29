@@ -4,6 +4,6 @@
 <path d="M180 125H270V146" class="line" marker-end="url(#arrow)"/>
 <rect x="16" y="146" width="148" height="42" rx="6" class="panel"/><text x="90" y="172" class="label" text-anchor="middle">UI</text>
 <rect x="196" y="146" width="148" height="42" rx="6" class="panel"/><text x="270" y="172" class="label" text-anchor="middle">Adapter</text>
-<path d="M90 188V206H180V224" class="line" marker-end="url(#arrow)"/>
-<path d="M270 188V206H180" class="line" marker-end="url(#arrow)"/>
+<path d="M90 188V206H140V224" class="line" marker-end="url(#arrow)"/>
+<path d="M270 188V206H220V224" class="line" marker-end="url(#arrow)"/>
 <rect x="100" y="224" width="160" height="36" rx="6" class="panel"/><text x="180" y="247" class="label" text-anchor="middle">Shared utility</text></svg>

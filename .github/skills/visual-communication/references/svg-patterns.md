@@ -1,6 +1,6 @@
 # Composable SVG patterns
 
-Use these as source examples, not as a prescribed component system. SVG is a static image; draw only controls and states that are relevant. For interactive controls use HTML.
+Use the schematic pattern index in [SKILL.md](../SKILL.md) to choose examples before opening their source. Use these as source examples, not as a prescribed component system. SVG is a static image; draw only controls and states that are relevant. For interactive controls use HTML.
 
 | Pattern | Reference | Use |
 | --- | --- | --- |
