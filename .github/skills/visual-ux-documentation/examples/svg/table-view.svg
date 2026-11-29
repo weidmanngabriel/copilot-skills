@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" aria-labelledby="title desc">
+<title id="title">Comparison table</title>
+<desc id="desc">Static management overview, one fictional record per row, with search, filters and explicit status labels.</desc>
+<style>
+/* Neutral fallback tokens: canvas #f5f6f8, surface #fff, ink #202936, muted #526071, line #d8dee5, accent #315c9b, good #176a45, warning #855700, danger #b42318. Replace consistently with project tokens. */
+.canvas{fill:#f5f6f8}.panel{fill:#fff;stroke:#d8dee5;stroke-width:1}.rule{stroke:#d8dee5;stroke-width:1}.field{fill:#fff;stroke:#b9c2ce;stroke-width:1}.head{fill:#f1f3f6}.primary{fill:#315c9b}.title{font:700 26px Arial,sans-serif;fill:#202936}.section{font:700 18px Arial,sans-serif;fill:#202936}.label{font:600 14px Arial,sans-serif;fill:#202936}.body{font:400 14px Arial,sans-serif;fill:#202936}.small{font:400 12px Arial,sans-serif;fill:#526071}.button{font:600 14px Arial,sans-serif;fill:#fff}.good{fill:#176a45}.warn{fill:#855700}.bad{fill:#b42318}.accent{fill:#315c9b}.icon{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<rect width="960" height="430" class="canvas"/>
+<text x="24" y="28" class="small" >DESIGN DRAFT · SAMPLE DATA</text>
+<rect x="24" y="44" width="912" height="362" rx="8" class="panel"/>
+<text x="48" y="88" class="title" >Access management</text>
+<rect x="765" y="63" width="147" height="36" rx="6" class="primary"/>
+<text x="838.5" y="86" class="button" text-anchor="middle">Add record</text>
+<rect x="48" y="105" width="864" height="40" rx="6" class="field"/>
+<text x="64" y="130" class="small" >Search contacts …</text>
+<rect x="48" y="158" width="176" height="34" rx="6" class="field"/>
+<text x="60" y="180" class="body" >Status: All</text>
+<text x="208" y="180" class="body" text-anchor="middle">⌄</text>
+<rect x="236" y="158" width="174" height="34" rx="6" class="field"/>
+<text x="248" y="180" class="body" >Role: All</text>
+<text x="394" y="180" class="body" text-anchor="middle">⌄</text>
+<rect x="422" y="158" width="174" height="34" rx="6" class="field"/>
+<text x="434" y="180" class="body" >Expiry: All</text>
+<text x="580" y="180" class="body" text-anchor="middle">⌄</text>
+<text x="912" y="180" class="small" text-anchor="end">3 records</text>
+<rect x="48" y="208" width="864" height="36" rx="3" class="head"/>
+<text x="64" y="231" class="label" >Contact</text>
+<text x="296" y="231" class="label" >Role</text>
+<text x="493" y="231" class="label" >Status</text>
+<text x="700" y="231" class="label" >Valid until</text>
+<text x="64" y="269" class="label" >Alex Sample</text>
+<text x="296" y="269" class="body" >Editor</text>
+<text x="493" y="269" class="body good" >Active</text>
+<text x="700" y="269" class="body" >31 May 2028</text>
+<path d="M48 284H912" class="rule"/>
+<text x="64" y="312" class="label" >Sam Example</text>
+<text x="296" y="312" class="body" >Reviewer</text>
+<text x="493" y="312" class="body warn" >Expiring soon</text>
+<text x="700" y="312" class="body" >15 Dec 2026</text>
+<path d="M48 327H912" class="rule"/>
+<text x="64" y="355" class="label" >Jamie Demo</text>
+<text x="296" y="355" class="body" >Editor</text>
+<text x="493" y="355" class="body bad" >Expired</text>
+<text x="700" y="355" class="body" >30 Sep 2026</text>
+<path d="M48 370H912" class="rule"/>
+<text x="48" y="386" class="small" >Select a record to inspect its details and history.</text>
+</svg>
