@@ -63,6 +63,7 @@ Read only the useful sample(s) below and, when needed, one or more relevant guid
 
 ## 4. Verify and deliver
 
-- Check content, relationships, chart geometry, XML or Mermaid syntax, references and permissions. Render with an available trusted viewer at intended and narrow widths; inspect clipping, overlap, contrast, labels and arrow direction. For HTML test interactions, keyboard access, relevant states and viewport sizes, and absence of unintended side effects.
+- For every generated SVG, run the provided read-only [validator](scripts/copilot-validate-svg.ps1) before delivery, using the installed skill's real script path and the actual SVG path. In the skill directory: `& ./scripts/copilot-validate-svg.ps1 -Path $svgPath` (PowerShell 5.1+). Use this fixed script instead of generating inline validation commands. A PASS checks structure, dimensions, metadata and basic passive-SVG rules only; fix errors and rerun. If unavailable or not authorized, report the missing check; do not bypass approvals.
+- Check content, relationships, chart geometry, Mermaid syntax, references and permissions. Render with an available trusted viewer at intended and narrow widths; inspect clipping, overlap, contrast, labels and arrow direction. For HTML test interactions, keyboard access, relevant states and viewport sizes, and absence of unintended side effects.
 - Provide the actual artifact and a short explanation with assumptions and unverified checks. Never claim rendering, integration or implementation without evidence.
 - When maintaining the skill, use the [acceptance tests](tests/acceptance.md); distinguish example validation from a real Copilot run.
