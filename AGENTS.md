@@ -29,7 +29,7 @@ This repository contains reusable agent skills for GitHub Copilot and other comp
 ## Visuals and documentation
 
 - Document important design decisions and actual behavior close to the relevant skill. Prefer updating existing documentation over adding duplicate or chronological notes. Use Git history for obsolete versions.
-- For UI/UX skills, include meaningful visual references when they help reproduce the intended result. Prefer standalone SVG for static mockups, embedded styles and synthetic data; use HTML only for required interaction, and Mermaid for process or architecture diagrams.
+- Include meaningful visual references when they help reproduce the intended result. Use standalone SVG by default for visual communication in chat; for maintained Markdown documentation choose Mermaid when its readable, editable source is sufficient, or SVG when greater graphical flexibility adds value. Use HTML for interactive prototypes. See [visual-communication](.github/skills/visual-communication/SKILL.md).
 - Use readable Markdown, meaningful filenames, descriptive alt text, relative links and a clear distinction between proposals and implemented behavior.
 - Keep long-term architectural decisions separate from local implementation details. Create an ADR only when a decision has durable, repository-wide consequences.
 - Make documentation changes part of the same change as the affected skill. Do not describe planned capabilities as already available.
