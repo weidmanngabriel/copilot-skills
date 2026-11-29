@@ -45,8 +45,10 @@ Make the subject easier to understand, not merely more decorative. Work in the u
 
 ## Load task-specific references
 
-Read only the references needed for the current task, in addition to this entry point:
+For visual work, read the visual design guide and the task-specific references needed for the current task, in addition to this entry point:
 
+- [Visual design](references/visual-design.md) — read for hierarchy, chat-sized layouts, contrast and composition.
+- [SVG patterns](references/svg-patterns.md) — read for reusable compact graphics and composable building blocks.
 - [UI/UX design and documentation](references/ui-ux.md) — mockups, roles, states, responsive design and preserving approved concepts.
 - [Diagrams and comparisons](references/diagrams.md) — processes, architecture, relationships and timelines.
 - [Data visualization](references/data-visualization.md) — chart selection, scales, units and data integrity.
@@ -54,9 +56,9 @@ Read only the references needed for the current task, in addition to this entry 
 
 ## Generate standalone SVG
 
-- Start from the closest reference in the [diagram patterns](references/diagrams.md), [data patterns](references/data-visualization.md), or [UI mockups](references/ui-ux.md). Adapt and combine relevant patterns rather than copying irrelevant content.
+- Start from the [compact SVG patterns](references/svg-patterns.md) or the closest reference in the [diagram patterns](references/diagrams.md), [data patterns](references/data-visualization.md), or [UI mockups](references/ui-ux.md). Adapt and combine relevant patterns rather than copying irrelevant content.
 - Produce valid UTF-8 XML; escape text and attribute values; include namespace, explicit dimensions, matching viewBox, title and description. Use simple SVG primitives and embedded CSS with semantic classes and compatible literal colors. Keep the background opaque and text legible across IDE themes.
-- Choose dimensions according to content, typically 24 px outer padding and a 4/8 px spacing rhythm. Use readable text (typically 14–16 px at intended display size). Wrap long labels with explicit text lines; enlarge the canvas rather than shrinking the text.
+- Choose dimensions according to content and actual display width. For narrow chats, design at approximately 360–480 px rather than scaling desktop diagrams; use a vertical layout or separate full-size preview if needed. Use a 4/8 px spacing rhythm. Use readable text (typically 14–16 px at intended display size). Wrap long labels with explicit text lines; enlarge the canvas rather than shrinking the text.
 - Keep SVG passive and self-contained: no scripts, event handlers, foreignObject, external CSS, fonts, network resources or secrets.
 - Discussion drafts belong in a permitted temporary/local preview location. Do not commit every chat visualization or modify application files just to show an idea.
 - When documenting an approved visual, store it with the relevant Markdown and embed it using meaningful alt text and relative paths.
@@ -64,5 +66,6 @@ Read only the references needed for the current task, in addition to this entry 
 ## Review and deliver
 
 - Check factual content, XML, dimensions and references. Render the image using an available trusted viewer and inspect for clipping, collisions, contrast, arrow direction, missing glyphs and readability at intended display size. Verify numerical values and time scales; aim for WCAG AA text contrast. If rendering is unavailable, disclose that limitation.
-- For Mermaid, keep source readable, validate syntax and preview where possible. For HTML, test the relevant controls and confirm that the prototype has no unintended side effects.
+- For Mermaid, keep source readable, validate syntax and preview where possible; see the [editable Markdown example](examples/mermaid/review-flow.md). For HTML, start from the [prototype examples](references/interactive-prototypes.md), test the relevant controls and confirm that the prototype has no unintended side effects.
+- Use the [acceptance test catalog](tests/acceptance.md) when evaluating skill behavior or changing its examples. Distinguish asset validation from an actual Copilot test.
 - Deliver the visual with a concise explanation, artifact link and any important assumptions. Distinguish drafts, approved concepts and implemented behavior. Follow repository authorization and review rules.

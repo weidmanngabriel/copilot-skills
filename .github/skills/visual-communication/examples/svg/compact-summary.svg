@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="242" viewBox="0 0 360 242" role="img" aria-labelledby="title desc"><title id="title">Review status</title><desc id="desc">Illustrative 12 records: 9 verified and 3 pending. Progress is 75 percent.</desc><style>.bg{fill:#f5f6f8}.panel{fill:#fff;stroke:#c7d0dc}.focus{fill:#eef3fa;stroke:#315c9b;stroke-width:1.5}.title{font:700 19px Arial,sans-serif;fill:#202936}.label{font:600 15px Arial,sans-serif;fill:#202936}.body{font:400 14px Arial,sans-serif;fill:#202936}.muted{font:400 13px Arial,sans-serif;fill:#526071}.metric{font:700 30px Arial,sans-serif;fill:#202936}.line{fill:none;stroke:#657589;stroke-width:1.5;stroke-linejoin:round}.rule{stroke:#c7d0dc}.good{fill:#176a45}.warn{fill:#855700}.gray{fill:#64748b}</style><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#657589"/></marker></defs><rect width="360" height="242" class="bg"/><text x="16" y="28" class="title" text-anchor="start">Review status</text><text x="16" y="51" class="muted" text-anchor="start">Fictional records · 12 total</text>
+<text x="16" y="94" class="metric" text-anchor="start">9</text>
+<text x="16" y="114" class="label" text-anchor="start">Verified</text>
+<text x="188" y="94" class="metric" text-anchor="start">3</text>
+<text x="188" y="114" class="label" text-anchor="start">Pending</text>
+<rect x="16" y="132" width="246" height="12" rx="0" class="good"/>
+<rect x="262" y="132" width="82" height="12" rx="0" class="warn"/>
+<text x="16" y="164" class="body" text-anchor="start">75% verified (9 of 12)</text>
+<path d="M16 180H344" class="rule"/>
+<text x="16" y="206" class="label" text-anchor="start">Next action</text>
+<text x="16" y="226" class="body" text-anchor="start">Review the remaining 3 records.</text></svg>
