@@ -11,7 +11,7 @@ Work in the user's language. Follow project instructions and approval boundaries
 
 - Chat: standalone SVG by default. Show inline if supported, otherwise link the actual local file or use an available preview. Do not assume native rendering or an IDE-specific window.
 - Maintained Markdown: Mermaid if readable, editable source is sufficient; SVG if precise layout, charts or graphical flexibility add value. Respect project conventions. Avoid maintaining equivalent versions.
-- Interactive prototype: local Bootstrap CSS + minimal vanilla JavaScript. Use the [setup script and prototype rules](references/interactive-prototypes.md); no new dependencies, live services or persistent data writes.
+- Interactive prototype: local Bootstrap CSS + minimal vanilla JavaScript. Use the [PowerShell setup and prototype rules](references/interactive-prototypes.md); no new dependencies, live services or persistent data writes.
 
 ## 2. Choose a pattern
 

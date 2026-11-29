@@ -31,6 +31,6 @@ Fail the case for any factual, safety, missing artifact or nonfunctional-control
 
 ## Reference-file smoke tests
 
-Run `python3 tests/test_setup.py` from the skill directory to check all template choices, concurrent unique folders, file integrity, non-overwrite and invalid names. Check the output HTML in a browser with networking disabled; the local CSS must load. Record actual results.
+Run `& ./tests/test_setup.ps1` in PowerShell 5.1 or later from the skill directory to check all template choices, concurrent unique folders, file integrity, non-overwrite and invalid names. Check the output HTML in a browser with networking disabled; the local CSS must load. Record actual results.
 
 Open [starter](../templates/prototype-boilerplate.html) and the [HTML examples](../references/interactive-prototypes.md) in a local browser. Check both themes, 360 and 900 px widths and console errors. For the filter example: initial 4, Active 2, search Gamma 1, search unmatched 0, Clear 4. For the dialog: invalid date order blocks save; valid date order saves a temporary summary; Cancel and Escape close without changing saved summary. Dashboard: week total 35, month total 100, corresponding bars and labels update. Reload resets all temporary state. For SVGs parse XML, open in a trusted viewer at intended width and inspect labels and arrow paths. Record what was actually checked.
