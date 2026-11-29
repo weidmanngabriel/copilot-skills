@@ -1,6 +1,6 @@
 ---
 name: visual-communication
-description: Explain ideas visually using SVG in chat, Mermaid or SVG in Markdown documentation, and HTML for interactive prototypes. Use for diagrams, architecture, workflows, comparisons, charts, timelines, visual explanations and conceptual discussions whenever a visual materially improves understanding.
+description: Explain ideas visually using SVG in chat, Mermaid or SVG in Markdown documentation, and HTML for interactive prototypes. Use for diagrams, architecture, workflows, comparisons, charts, timelines, visual explanations UI/UX mockups, forms, dashboards, navigation and conceptual discussions whenever a visual materially improves understanding.
 ---
 
 # Visual communication
@@ -29,7 +29,7 @@ Make the subject easier to understand, not merely more decorative. Work in the u
 | How do alternatives compare? | Aligned rows or columns, shared units and scales |
 | When does something happen? | Timeline, milestones or duration bars with a consistent time scale |
 | How do quantities differ? | Bar chart for categories, line chart for trends, scatter plot for relationships |
-| What would the application look like? | UI mockup; see [visual UX documentation](../visual-ux-documentation/SKILL.md) |
+| What would the application look like? | UI mockup; see [UI/UX design](references/ui-ux.md) |
 
 - Identify the primary message, the audience and the relationship that matters. Remove elements that do not help answer the question.
 - Establish a natural reading order. Align edges, labels and baselines; group related elements through proximity and spacing before adding borders. Keep typography restrained and consistent.
@@ -38,10 +38,19 @@ Make the subject easier to understand, not merely more decorative. Work in the u
 - For charts, label units, time range and series as needed. Use a zero baseline for bars, honest scales and proportional lengths. Distinguish missing data from zero. Never invent actual data. Mark examples as illustrative and cite relevant sources when using factual data.
 - Prefer a compact visual with a short explanatory sentence to a crowded infographic. Split complex topics into separate views when necessary.
 
+## Load task-specific references
+
+Read only the references needed for the current task, in addition to this entry point:
+
+- [UI/UX design and documentation](references/ui-ux.md) — mockups, roles, states, responsive design and preserving approved concepts.
+- [Diagrams and comparisons](references/diagrams.md) — processes, architecture, relationships and timelines.
+- [Data visualization](references/data-visualization.md) — chart selection, scales, units and data integrity.
+- [Interactive prototypes](references/interactive-prototypes.md) — standalone HTML, functional controls and safe local testing.
+
 ## Generate standalone SVG
 
-- Start from the closest reference: [process flow](examples/process-flow.svg), [bar chart](examples/bar-chart.svg), [timeline](examples/timeline.svg), or the [UI mockup examples](../visual-ux-documentation/SKILL.md). Adapt rather than copy irrelevant content.
-- Produce valid UTF-8 XML with namespace, explicit dimensions, matching viewBox, title and description. Use simple SVG primitives and embedded CSS with semantic classes and compatible literal colors. Keep the background opaque and text legible across IDE themes.
+- Start from the closest reference: [process flow](examples/process-flow.svg), [bar chart](examples/bar-chart.svg), [timeline](examples/timeline.svg), or the [UI mockup examples](references/ui-ux.md). Adapt rather than copy irrelevant content.
+- Produce valid UTF-8 XML; escape text and attribute values; include namespace, explicit dimensions, matching viewBox, title and description. Use simple SVG primitives and embedded CSS with semantic classes and compatible literal colors. Keep the background opaque and text legible across IDE themes.
 - Choose dimensions according to content, typically 24 px outer padding and a 4/8 px spacing rhythm. Use readable text (typically 14–16 px at intended display size). Wrap long labels with explicit text lines; enlarge the canvas rather than shrinking the text.
 - Keep SVG passive and self-contained: no scripts, event handlers, foreignObject, external CSS, fonts, network resources or secrets.
 - Discussion drafts belong in a permitted temporary/local preview location. Do not commit every chat visualization or modify application files just to show an idea.
@@ -49,6 +58,6 @@ Make the subject easier to understand, not merely more decorative. Work in the u
 
 ## Review and deliver
 
-- Check factual content, XML, dimensions and references. Render the image using an available trusted viewer and inspect for clipping, collisions, contrast, arrow direction, missing glyphs and readability at intended display size. Verify numerical values and time scales. If rendering is unavailable, disclose that limitation.
+- Check factual content, XML, dimensions and references. Render the image using an available trusted viewer and inspect for clipping, collisions, contrast, arrow direction, missing glyphs and readability at intended display size. Verify numerical values and time scales; aim for WCAG AA text contrast. If rendering is unavailable, disclose that limitation.
 - For Mermaid, keep source readable, validate syntax and preview where possible. For HTML, test the relevant controls and confirm that the prototype has no unintended side effects.
 - Deliver the visual with a concise explanation, artifact link and any important assumptions. Distinguish drafts, approved concepts and implemented behavior. Follow repository authorization and review rules.
